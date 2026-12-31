@@ -1,31 +1,32 @@
 # Summer 2027 Finance Internships in Texas
 
-Summer 2027 finance internships still open in Dallas, Houston, Austin and the rest of Texas, for current juniors (class of 2028): investment banking, real estate, private equity and asset management. MBA and PhD programs are left out, and master's programs have their own section.
+Summer 2027 finance internships still open in Dallas, Houston, Austin and the rest of Texas, for current juniors (class of 2028): investment banking, real estate, private equity and asset management.
 
-**22 jobs free to read in full.** Click a title, then Apply on its page opens the original posting (with a free account: one click with Google, no card). Updated December 31, 2026, once a day. [Search and filter](https://www.bellavego.com/internships/2027-summer?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-texas&utm_content=summer-2027-finance-internships-texas.top-search).
+**22 jobs free to read.** Updated December 31, 2026, once a day from employers' own career sites. [Search and filter](https://www.bellavego.com/internships/2027-summer?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-texas&utm_content=summer-2027-finance-internships-texas.top-search).
 
-**Get the ones that fit you by email, free.** [Make a free account](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-texas&utm_content=summer-2027-finance-internships-texas.top-account) with Google and say what you want: the work, the city, your class year. We email you new jobs that fit, and you can open every job here up to 3 days early. No card.
-
-Jump to: [More closing dates](#more-closing-dates) · [Investment banking (3)](#investment-banking-3) · [Trading, hedge funds and quant (2)](#trading-hedge-funds-and-quant-2) · [Asset management and equity research (2)](#asset-management-and-equity-research-2) · [Real estate (14)](#real-estate-14) · [Master's programs (1)](#masters-programs-1)
-
-**Closing in the next 14 days (1 job)**
-
-- **Jan 9** · [Brokerage Summer 2027 Internship - Houston, TX](https://www.bellavego.com/jobs/jll-brokerage-summer-2027-internship-houston-tx-1dd6e8d?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-texas&utm_content=summer-2027-finance-internships-texas.top-closing) · JLL · Houston, TX
-- [More closing dates](#more-closing-dates)
+**[Get new roles that fit you by email](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-texas&utm_content=summer-2027-finance-internships-texas.top-account).** Free account with Google, no card. You need it to apply.
 
 **Newest free jobs**
 
-- [Real Estate Investment Intern](https://www.bellavego.com/jobs/outpost-real-estate-investment-intern-7f12ee0?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-texas&utm_content=summer-2027-finance-internships-texas.top-free) · Outpost · Austin, TX · posted Dec 21
-- [2027 Investment Banking Summer Analyst, Energy](https://www.bellavego.com/jobs/scotiabank-2027-investment-banking-summer-analyst-energy-dc8f1cc?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-texas&utm_content=summer-2027-finance-internships-texas.top-free) · Scotiabank · Houston, TX · posted Dec 21
+- [Real Estate Investment Intern](https://www.bellavego.com/jobs/outpost-real-estate-investment-intern-7f12ee0?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-texas&utm_content=summer-2027-finance-internships-texas.top-free) · Outpost · Austin, TX · $42K yearly rate · posted Dec 21
+- [2027 Investment Banking Summer Analyst, Energy](https://www.bellavego.com/jobs/scotiabank-2027-investment-banking-summer-analyst-energy-dc8f1cc?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-texas&utm_content=summer-2027-finance-internships-texas.top-free) · Scotiabank · Houston, TX · $110K yearly rate · posted Dec 21
 - [Investment Analyst - Summer 2027 Internship](https://www.bellavego.com/jobs/beal-bank-investment-analyst-summer-2027-internship-06a4ed2?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-texas&utm_content=summer-2027-finance-internships-texas.top-free) · Beal Bank · Plano, TX · posted Dec 19
 - [Summer Internship](https://www.bellavego.com/jobs/hpi-real-estate-services-investments-summer-internship-38c3e60?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-texas&utm_content=summer-2027-finance-internships-texas.top-free) · HPI Real Estate Services & Investments · Austin, TX · posted Dec 17
-- [Land Intern Summer 2027 - Houston](https://www.bellavego.com/jobs/pultegroup-land-intern-summer-2027-houston-763213b?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-texas&utm_content=summer-2027-finance-internships-texas.top-free) · PulteGroup · Houston, TX · posted Dec 15
+- [Land Intern Summer 2027 - Houston](https://www.bellavego.com/jobs/pultegroup-land-intern-summer-2027-houston-763213b?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-texas&utm_content=summer-2027-finance-internships-texas.top-free) · PulteGroup · Houston, TX · $44K-$56K yearly rate · posted Dec 15
 
-**Every job on this list is free today.** With a free account you see the next ones up to 3 days before they open here: [see today's roles](https://www.bellavego.com/internships/2027-summer?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-texas&utm_content=summer-2027-finance-internships-texas.top-new). Sign in with Google, no card.
+**Closing in the next 60 days (2 jobs)**
+
+- **Jan 9** · [Brokerage Summer 2027 Internship - Houston, TX](https://www.bellavego.com/jobs/jll-brokerage-summer-2027-internship-houston-tx-1dd6e8d?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-texas&utm_content=summer-2027-finance-internships-texas.top-closing) · JLL · Houston, TX
+- **Feb 3** · [Valuations Advisory Summer 2027 Internship - Houston, TX](https://www.bellavego.com/jobs/jll-valuations-advisory-summer-2027-internship-houston-tx-0aeeb84?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-texas&utm_content=summer-2027-finance-internships-texas.top-closing) · JLL · Houston, TX
+- [More closing dates](#more-closing-dates)
+
+Jump to: [Investment banking (3)](#investment-banking-3) · [Trading, hedge funds and quant (2)](#trading-hedge-funds-and-quant-2) · [Asset management and equity research (2)](#asset-management-and-equity-research-2) · [Real estate (14)](#real-estate-14) · [Master's programs (1)](#masters-programs-1)
 
 **Closest lists:** [Summer 2027 Finance Internships in New York City](https://github.com/bellavego/summer-2027-finance-internships-nyc) · [Summer 2027 Investment Banking Internships](https://github.com/bellavego/summer-2027-investment-banking-internships) · [Summer 2027 Real Estate Internships](https://github.com/bellavego/summer-2027-real-estate-internships) · [Summer 2027 Finance Internships in Chicago](https://github.com/bellavego/summer-2027-finance-internships-chicago)
 
 **Want more than this list?** [Every summer 2027 finance and law internship on our board](https://github.com/bellavego/summer-2027-internships-finance-law).
+
+MBA and PhD programs are left out, and master's programs have their own section.
 
 **Graduating in 2028?** [Summer 2027 finance internships still open](https://www.bellavego.com/summer-2027-tracker?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-texas&utm_content=summer-2027-finance-internships-texas.tracker-2027): MBA and PhD programs left out, with days open, closing dates and graduation rules.
 
@@ -35,13 +36,12 @@ Jump to: [More closing dates](#more-closing-dates) · [Investment banking (3)](#
 
 **Other lists.** Finance: [Summer 2027 internships](https://github.com/bellavego/summer-2027-internships-finance-law), [Summer 2028 internships](https://github.com/bellavego/summer-2028-finance-internships), [First jobs](https://github.com/bellavego/finance-new-grad-2027). Law: [1L summer 2027](https://github.com/bellavego/1l-summer-associate-2027), [1L and 2L summer associate programs](https://github.com/bellavego/law-summer-associate-2027), [Legal internships](https://github.com/bellavego/summer-2027-legal-internships). Real estate: [Internships and first jobs](https://github.com/bellavego/real-estate-internships-entry-level).
 
-**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/summer-2027-finance-internships-texas/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20). If this list helps, star it so you can find it again.
+**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/summer-2027-finance-internships-texas/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
 
 ## More closing dates
 
 | Closes | Employer | Roles |
 |---|---|---|
-| Feb 3 | JLL | [Valuations Advisory Summer 2027 Internship - Houston, TX](https://www.bellavego.com/jobs/jll-valuations-advisory-summer-2027-internship-houston-tx-0aeeb84?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-texas&utm_content=summer-2027-finance-internships-texas.closing) |
 | Mar 12 | PulteGroup | [Land Intern Summer 2027 - Houston](https://www.bellavego.com/jobs/pultegroup-land-intern-summer-2027-houston-763213b?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-texas&utm_content=summer-2027-finance-internships-texas.closing)<br>[Land Intern Summer 2027 - San Antonio](https://www.bellavego.com/jobs/pultegroup-land-intern-summer-2027-san-antonio-eb38593?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-texas&utm_content=summer-2027-finance-internships-texas.closing) |
 
 Dates are the ones employers state in their own postings; most state none. [All deadlines](https://www.bellavego.com/deadlines?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-texas&utm_content=summer-2027-finance-internships-texas.deadlines).
@@ -124,4 +124,4 @@ Membership adds the newest roles, 3 days before they are free here, and up to tw
 - [All lists](https://github.com/bellavego?tab=repositories)
 
 ---
-Maintained by [BellAveGo](https://www.bellavego.com?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-texas&utm_content=summer-2027-finance-internships-texas.footer), a job board for finance, law and real estate. Star this list to find it again. Wrong tag or a closed role? [Tell us in an issue](https://github.com/bellavego/summer-2027-finance-internships-texas/issues/new).
+Maintained by [BellAveGo](https://www.bellavego.com?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-texas&utm_content=summer-2027-finance-internships-texas.footer), a job board for finance, law and real estate. Wrong tag or a closed role? [Tell us in an issue](https://github.com/bellavego/summer-2027-finance-internships-texas/issues/new).
