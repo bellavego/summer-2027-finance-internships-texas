@@ -26,17 +26,11 @@ Jump to: [Investment banking (3)](#investment-banking-3) · [Trading, hedge fund
 
 **Want more than this list?** [Every summer 2027 finance and law internship on our board](https://github.com/bellavego/summer-2027-internships-finance-law).
 
+**Other lists.** Finance: [Summer 2027 internships](https://github.com/bellavego/summer-2027-internships-finance-law), [Summer 2028 internships](https://github.com/bellavego/summer-2028-finance-internships), [First jobs](https://github.com/bellavego/finance-new-grad-2027). Law: [1L summer 2027](https://github.com/bellavego/1l-summer-associate-2027), [1L and 2L summer associate programs](https://github.com/bellavego/law-summer-associate-2027), [Legal internships](https://github.com/bellavego/summer-2027-legal-internships). Real estate: [Internships and first jobs](https://github.com/bellavego/real-estate-internships-entry-level).
+
 MBA and PhD programs are left out, and master's programs have their own section.
 
 **Graduating in 2028?** [Summer 2027 finance internships still open](https://www.bellavego.com/summer-2027-tracker?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-texas&utm_content=summer-2027-finance-internships-texas.tracker-2027): MBA and PhD programs left out, with days open, closing dates and graduation rules.
-
-**27 open postings from 17 employers on our board** (25 different jobs; some are posted once per office).
-
-**Employers with the most open roles:** Scotiabank (3), Brookfield Properties (2), D.R. Horton (2), EMBREY (2), Federal Home Loan Bank of Dallas (2), JLL (2). 10 postings state pay and 4 state a closing date.
-
-**Other lists.** Finance: [Summer 2027 internships](https://github.com/bellavego/summer-2027-internships-finance-law), [Summer 2028 internships](https://github.com/bellavego/summer-2028-finance-internships), [First jobs](https://github.com/bellavego/finance-new-grad-2027). Law: [1L summer 2027](https://github.com/bellavego/1l-summer-associate-2027), [1L and 2L summer associate programs](https://github.com/bellavego/law-summer-associate-2027), [Legal internships](https://github.com/bellavego/summer-2027-legal-internships). Real estate: [Internships and first jobs](https://github.com/bellavego/real-estate-internships-entry-level).
-
-**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/summer-2027-finance-internships-texas/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
 
 ## More closing dates
 
@@ -109,6 +103,14 @@ These are the newest roles on our board. Each opens to everyone on the date in i
 | Role | Location | Link |
 |---|---|---|
 | Wealth Management Internship: Summer 2027 | Houston, TX | [Opens Jan 3](https://www.bellavego.com/internships/2027-summer/wealth-management?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-texas&utm_content=summer-2027-finance-internships-texas.locked) · [See it free](https://www.bellavego.com/sign-up?role=cb32844&utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-texas&utm_content=summer-2027-finance-internships-texas.locked-trial) |
+
+## This list in numbers
+
+**27 open postings from 17 employers on our board** (25 different jobs; some are posted once per office).
+
+**Employers with the most open roles:** Scotiabank (3), Brookfield Properties (2), D.R. Horton (2), EMBREY (2), Federal Home Loan Bank of Dallas (2), JLL (2). 10 postings state pay and 4 state a closing date.
+
+**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/summer-2027-finance-internships-texas/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
 
 ## How to read this list
 
