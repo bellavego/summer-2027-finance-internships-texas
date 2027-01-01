@@ -2,7 +2,7 @@
 
 Summer 2027 finance internships still open in Dallas, Houston, Austin and the rest of Texas, for current juniors (class of 2028): investment banking, real estate, private equity and asset management.
 
-**24 jobs free to read.** Updated December 31, 2026, once a day from employers' own career sites. [Search and filter](https://www.bellavego.com/internships/2027-summer?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-texas&utm_content=summer-2027-finance-internships-texas.top-search).
+**24 jobs free to read.** Updated January 1, 2027, once a day from employers' own career sites. [Search and filter](https://www.bellavego.com/internships/2027-summer?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-texas&utm_content=summer-2027-finance-internships-texas.top-search).
 
 **[Get new roles that fit you by email](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=summer-2027-finance-internships-texas&utm_content=summer-2027-finance-internships-texas.top-account).** Free account with Google, no card. You need it to apply, and it shows the newest role here now ([title](#new-in-the-last-3-days-1)).
 
